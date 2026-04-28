@@ -1,0 +1,20 @@
+{
+    "name": "ai-content-assistant",
+    "version": "1.0.0",
+    "description": "AI内容创作助手 - B站视频内容智能改写分发平台",
+    "private": true,
+    "workspaces": [
+        "frontend",
+        "backend"
+    ],
+    "scripts": {
+        "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+        "dev:frontend": "npm run dev --workspace=frontend",
+        "dev:backend": "npm run dev --workspace=backend",
+        "build": "npm run build --workspace=frontend && npm run build --workspace=backend",
+        "start": "npm run start --workspace=backend"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
